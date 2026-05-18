@@ -2,58 +2,45 @@
 
 <div align="center">
 
-### A premium, minimalist, and mobile-first Wordle-inspired game.
+### A modern and addictive Wordle-inspired word puzzle game built for mobile and web.
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=for-the-badge&logo=tailwind-css&logoColor=38BDF8)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+<br>
+
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
+<img src="https://img.shields.io/badge/TailwindCSS-0F172A?style=for-the-badge&logo=tailwind-css&logoColor=38BDF8" />
+<img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
+
+<br><br>
+
+<a href="./app-release.apk">
+  <img src="https://img.shields.io/badge/Download%20APK-Play%20Now-success?style=for-the-badge&logo=android" />
+</a>
 
 </div>
 
 ---
 
-# ✨ Overview
+# ✨ About The Game
 
-WORDLE is a modern and interactive word puzzle game inspired by the classic Wordle experience.  
-Designed with a sleek interface, smooth animations, and responsive layouts, the game delivers a seamless experience across both mobile and desktop devices.
+WORDLE is a fun and interactive word guessing game where players must discover a hidden **5-letter word** within **6 attempts**.
 
-Built using modern frontend technologies with Firebase integration for authentication and player data management.
+Each guess provides instant color-based feedback that helps players identify the correct letters and positions. Designed with smooth animations, a clean UI, and responsive layouts, the game delivers an engaging experience across both mobile and desktop devices.
+
+The project focuses on simplicity, speed, and an enjoyable gameplay experience while maintaining a modern and premium design.
 
 ---
 
 # 🚀 Features
 
-## 🎮 Classic Gameplay
-- Guess the hidden **5-letter word** in **6 attempts**
-- Real-time feedback after every guess
-- Smooth gameplay experience
-
-## 👤 User Profiles
-- Create and manage profiles
-- Track wins and streaks
-- Personalized gameplay statistics
-
-## 🎨 Theme Customization
-Choose from multiple beautiful themes:
-- 🌑 Dark
-- 🍵 Matcha
-- 🌸 Sakura
-- 🎯 Classic
-
-## 🔐 Authentication
-- Sign up & Login support
-- Guest mode available
-- Secure Firebase authentication
-
-## 📊 Shareable Stats
-- Share game results with friends
-- Track your performance history
-
-## 📱 Responsive Design
-- Mobile-first UI
-- Optimized for all screen sizes
-- Smooth and clean user experience
+- 🎮 Classic Wordle-inspired gameplay
+- 🟩 Real-time color feedback system
+- ⚡ Smooth animations and fast performance
+- 📱 Fully responsive mobile-first design
+- 🎨 Multiple beautiful themes
+- 🔐 Firebase authentication support
+- 📊 User statistics and streak tracking
+- 🌙 Clean and modern UI experience
 
 ---
 
@@ -61,50 +48,60 @@ Choose from multiple beautiful themes:
 
 1. Guess the hidden **5-letter word**
 2. You have **6 attempts**
-3. Tile colors provide hints:
+3. Tile colors will guide your guesses
 
 | Color | Meaning |
-|------|------|
+|-------|----------|
 | 🟩 Green | Correct letter in correct position |
 | 🟨 Yellow | Correct letter in wrong position |
-| ⬜ Gray | Letter not in the word |
+| ⬜ Gray | Letter not present in the word |
 
 ---
 
 # 🛠️ Tech Stack
 
-| Technology | Purpose |
-|------------|---------|
-| React | Frontend Development |
-| Vite | Fast Build Tool |
-| Tailwind CSS | Styling |
-| Framer Motion | Animations |
-| Firebase | Authentication & Database |
+- React
+- Vite
+- Tailwind CSS
+- Firebase
+- Framer Motion
 
 ---
 
-# 🌟 Upcoming Features
+# 📱 APK Download
 
-- 🌍 Multiplayer Mode
-- 🏆 Global Leaderboards
-- 🔥 Daily Challenges
-- 🎖️ Achievement System
-- 🌐 Online Matchmaking
+<div align="center">
+
+### Click below to download the Android APK
+
+<a href="./app-release.apk">
+  <img src="https://img.shields.io/badge/Download-Android%20APK-success?style=for-the-badge&logo=android" />
+</a>
+
+</div>
 
 ---
 
 # 👨‍💻 Developer
 
-### Arnav Rath
+<div align="center">
 
-- GitHub: https://github.com/arnav-rath11
+<img src="https://github.com/arnav-rath11.png" width="120" height="120" style="border-radius:50%;" />
+
+## Arnav Rath
+
+<a href="https://github.com/arnav-rath11">
+  <img src="https://img.shields.io/badge/GitHub-arnav--rath11-181717?style=for-the-badge&logo=github" />
+</a>
+
+</div>
 
 ---
 
 <div align="center">
 
-## ⭐ If you like this project, give it a star on GitHub!
+## ⭐ Star the repository if you enjoyed the game!
 
-### Made with ❤️ by Arnav Rath
+Made with ❤️ by **Arnav Rath**
 
 </div>
